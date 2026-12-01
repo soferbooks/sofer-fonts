@@ -32,6 +32,19 @@ the meteg); `modified/CHANGES.md` lists the changes.
 - **Vowels placed by each letter's shape** (ה ח ת ט ש ר ד ק ...), with the meteg right beside its vowel.
 - **Sefer Torah script with nikud**, the same height as the book faces, so both can share a page.
 
+## Recent changes
+
+- **2026-12-01.** Vilna Sofer, new version: ב's heel a little longer so it is told from כ at a glance,
+  ב and כ sharing one flat roof, מ as wide as ב, a gentler curve on ק's roof, the dagesh centred in
+  בּ כּ מּ and the vowel under ת centred, and in the bold more room between the letters and the marks
+  so small print (8-10 pt) stays clear. In Vilna Sofer, Vilna Classic, Hadassah, Mekorot Rashi and both
+  Sefer Torah fonts, the maqaf, sof pasuk, geresh, gershayim and quotation marks are set to each font's
+  own letters (the maqaf level with the letters' tops, the sof pasuk on the line). Checked over every
+  word of Tanach and the siddurim: nothing touches.
+- **2026-11-30.** Vilna Sofer rebuilt from the printed sefer's look (wider, squarer letters).
+- **2026-11-27.** Sofer Stam Sefarad: new Sefardi Sefer Torah letters drawn for Sofer; the earlier one
+  kept as Sofer Stam Sefarad Classic.
+
 ## Credits
 
 - The nikud and ta'amim of every font come from Ben Denckla's **Taamey D**

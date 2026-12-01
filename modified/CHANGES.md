@@ -2,8 +2,8 @@
 
 These are fonts Sofer prints with that come from other projects (Culmus, Google Noto, the David Libre
 project, DejaVu), with Sofer's changes. Each keeps its own name and its own licence (`../licenses/`);
-none of these licences reserves the name for the unchanged font. The scripts are in
-`../build-scripts/`. Everything was checked with HarfBuzz, which shapes text as browsers and Typst do.
+none of these licences reserves the name for the unchanged font. The scripts that made these changes
+are in this repository's history (before 2026-11-27, `build-scripts/`). Everything was checked with HarfBuzz, which shapes text as browsers and Typst do.
 
 ## The changes
 
@@ -20,23 +20,31 @@ none of these licences reserves the name for the unchanged font. The scripts are
 
 ## Which font got which
 
-| Font | Files | Changes |
-|---|---|---|
-| Frank Ruehl CLM (Culmus) | `FrankRuehlCLM-Medium`, `-Bold`, `-MediumOblique`, `-BoldOblique` | A B C D H |
-| Keter YG (Culmus) | `KeterYG-Medium`, `-Bold` | A B C D (no spacing) E H |
-| Keter YG oblique (Culmus) | `KeterYG-MediumOblique`, `-BoldOblique` | A B C D H |
-| Simple CLM (Culmus) | `SimpleCLM-Medium`, `-Bold`, `-MediumOblique`, `-BoldOblique` | A B C D H |
-| Shofar (Culmus) | `ShofarRegular` | A B C D (no spacing) E H |
-| Shofar Demi Bold (Culmus) | `ShofarDemi-Bold` | A B C E H |
-| Taamey Ashkenaz (Culmus) | `TaameyAshkenaz-Medium`, `-Bold` | A B C D (no spacing) E H |
-| Taamey David CLM (Culmus) | `TaameyDavidCLM-Medium`, `-Bold` | A B C D (no spacing) E H |
-| Keter Aram Tsova | `KeterAramTsova` | A B C D (no spacing) E F H |
-| Noto Rashi Hebrew (Google) | `NotoRashiHebrew-Regular`, `-Bold` | A B C D H |
-| Noto Serif Hebrew (Google) | `NotoSerifHebrew-Regular`, `-Bold` | A B C D H |
-| David Libre | `DavidLibre-Regular`, `-Bold` | A B C D G H |
-| DejaVu Sans | `DejaVuSans` | H |
+| Font | Files | Made from | Changes |
+|---|---|---|---|
+| Frank Ruehl CLM (Culmus) | `FrankRuehlCLM-Medium`, `-Bold`, `-MediumOblique`, `-BoldOblique` | 0.121 | A B C D H |
+| Keter YG (Culmus) | `KeterYG-Medium`, `-Bold` | 0.103 | A B C D (no spacing) E H |
+| Keter YG oblique (Culmus) | `KeterYG-MediumOblique`, `-BoldOblique` | 0.103 | A B C D H |
+| Simple CLM (Culmus) | `SimpleCLM-Medium`, `-Bold`, `-MediumOblique`, `-BoldOblique` | 0.110 | A B C D H |
+| Shofar (Culmus) | `ShofarRegular` | 1.6 | A B C D (no spacing) E H |
+| Shofar Demi Bold (Culmus) | `ShofarDemi-Bold` | 0.150 | A B C E H |
+| Taamey Ashkenaz (Culmus) | `TaameyAshkenaz-Medium`, `-Bold` | 0.200 | A B C D (no spacing) E H |
+| Taamey David CLM (Culmus) | `TaameyDavidCLM-Medium`, `-Bold` | 0.110 | A B C D (no spacing) E H |
+| Keter Aram Tsova | `KeterAramTsova` | 1.6 | A B C D (no spacing) E F H |
+| Noto Rashi Hebrew (Google) | `NotoRashiHebrew-Regular`, `-Bold` | 1.007 | A B C D H |
+| Noto Serif Hebrew (Google) | `NotoSerifHebrew-Regular`, `-Bold` | 2.004 | A B C D H |
+| David Libre | `DavidLibre-Regular`, `-Bold` | 1.100 | A B C D G H |
+| DejaVu Sans | `DejaVuSans` | 2.35 | H |
 
 A known side effect of D in the fonts that are spaced (Frank Ruehl CLM above all): letters set apart for
 the widest vowel the next letter could have leave visible gaps inside some words (e.g. after the first
 letter of מִזְמֽוֹר). Sofer prints text with nikud in its own fonts, so this was not refined further.
-`../docs/frank-ruehl-meteg.pdf` shows the meteg in Frank Ruehl CLM before and after.
+**Made from** is the version of each font that Sofer changed. The Culmus fonts here are older releases
+(Frank Ruehl CLM 0.121, Simple CLM 0.110, Keter YG 0.103); Culmus' current release is 0.140.
+
+**A correction (2026-12-02).** An earlier version of this repository had a PDF, `docs/frank-ruehl-meteg.pdf`,
+comparing "Frank Ruehl CLM 0.140" with Sofer's change D. The "original" in it was in fact Frank Ruehl CLM
+**0.121**, which gives the meteg no position of its own, so every program leaves it at the letter's left
+edge - that is what the PDF showed. It does not show how the current Frank Ruehl CLM places the meteg: as
+Culmus' maintainer pointed out, the current release renders it properly (LibreOffice, and HarfBuzz in
+FontForge). The PDF has been removed; change D was made on, and only concerns, version 0.121.
