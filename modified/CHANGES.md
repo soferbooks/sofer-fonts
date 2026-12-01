@@ -39,12 +39,24 @@ are in this repository's history (before 2026-11-27, `build-scripts/`). Everythi
 A known side effect of D in the fonts that are spaced (Frank Ruehl CLM above all): letters set apart for
 the widest vowel the next letter could have leave visible gaps inside some words (e.g. after the first
 letter of מִזְמֽוֹר). Sofer prints text with nikud in its own fonts, so this was not refined further.
-**Made from** is the version of each font that Sofer changed. The Culmus fonts here are older releases
-(Frank Ruehl CLM 0.121, Simple CLM 0.110, Keter YG 0.103); Culmus' current release is 0.140.
+**Made from** is the version of each font that Sofer changed. The Culmus fonts here were made from older
+releases (Frank Ruehl CLM 0.121, Simple CLM 0.110); Culmus' current release is **0.140** (August 2024), whose
+notes say "All fonts with diacritics now support meteg". Compared with it (2026-12-02), over every word of
+Tanach and the siddurim with a meteg (about 26,000), shaped with HarfBuzz - a meteg counted "far" when more
+than 0.09 em from its vowel:
+
+| Font | Culmus 0.140 | Sofer's version |
+|---|---|---|
+| Frank Ruehl CLM | no meteg far or touching | 13 far |
+| Simple CLM | 571 far, 1,379 touching | none |
+| Keter YG (unchanged in 0.140) | 13 touching | none |
+| Shofar (unchanged in 0.140) | none | none |
+
+So for Frank Ruehl CLM, Culmus' own current release already places the meteg well - change D adds nothing
+there over 0.140; what Sofer's version adds is only A, B and C (the kamatz katan's look, and the shva na and
+dagesh chazak, which 0.140 does not have). For Simple CLM and Keter YG, change D still matters.
 
 **A correction (2026-12-02).** An earlier version of this repository had a PDF, `docs/frank-ruehl-meteg.pdf`,
 comparing "Frank Ruehl CLM 0.140" with Sofer's change D. The "original" in it was in fact Frank Ruehl CLM
-**0.121**, which gives the meteg no position of its own, so every program leaves it at the letter's left
-edge - that is what the PDF showed. It does not show how the current Frank Ruehl CLM places the meteg: as
-Culmus' maintainer pointed out, the current release renders it properly (LibreOffice, and HarfBuzz in
-FontForge). The PDF has been removed; change D was made on, and only concerns, version 0.121.
+**0.121**, which gives the meteg no position, so every program leaves it at the letter's left edge - that
+is what the PDF showed, not the current Frank Ruehl CLM. The PDF has been removed.
