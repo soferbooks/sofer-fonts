@@ -34,6 +34,12 @@ the meteg); `modified/CHANGES.md` lists the changes.
 
 ## Recent changes
 
+- **2026-12-02.** ירושלים spelled with a chirik on the final ם (יְרוּשָׁלַ͏ִם, יְרוּשָׁלָֽ͏ִם) and ירושלמה with a
+  shva after the joiner: the extra vowel is now set under the gap between the ל and the ם / מ, level with the
+  kamatz or patach, and moved just clear when a ta'am or meteg is under the ל too. In Frank Sofer, Vilna Sofer,
+  Vilna Classic, Hadassah, Mekorot Rashi and both Sefer Torah fonts (regular and bold); only the mark
+  placement changed. Checked over every word of Tanach and the siddurim: nothing touching that was not
+  before, every ירושלם form clear.
 - **2026-12-01.** Vilna Sofer, new version: ב's heel a little longer so it is told from כ at a glance,
   ב and כ sharing one flat roof, מ as wide as ב, a gentler curve on ק's roof, the dagesh centred in
   בּ כּ מּ and the vowel under ת centred, and in the bold more room between the letters and the marks
