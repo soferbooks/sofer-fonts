@@ -52,9 +52,9 @@ than 0.09 em from its vowel:
 | Keter YG (unchanged in 0.140) | 13 touching | none |
 | Shofar (unchanged in 0.140) | none | none |
 
-So for Frank Ruehl CLM, Culmus' own current release already places the meteg well - change D adds nothing
-there over 0.140; what Sofer's version adds is only A, B and C (the kamatz katan's look, and the shva na and
-dagesh chazak, which 0.140 does not have). For Simple CLM and Keter YG, change D still matters.
+Both versions of Frank Ruehl CLM place the meteg near its vowel; Sofer's sets it beside the vowel at a fixed
+gap, and its 13 "far" words are all ירושלים spelled with a chirik on the final ם (to be fixed). Sofer's version
+also has A, B and C (the kamatz katan's look, and the shva na and dagesh chazak, which 0.140 does not have).
 
 **A correction (2026-12-02).** An earlier version of this repository had a PDF, `docs/frank-ruehl-meteg.pdf`,
 comparing "Frank Ruehl CLM 0.140" with Sofer's change D. The "original" in it was in fact Frank Ruehl CLM
